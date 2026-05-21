@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@700&display=swap');
+
+
+
+/* Scrollbar hiding */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(163, 163, 163, 0.9);
+  border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(163, 163, 163, 0.9);
+}
+
+
+.rent-container {
+  width: 50vw;
+  height: 52.3vh;
+}
+
+@media (min-width: 1025px) and (max-width: 1920px) {
+  /* Standard desktop */
+  .rent-container {
+      width: 65vw;
+      height: 69.8vh;;
+  }
+}
+
+
